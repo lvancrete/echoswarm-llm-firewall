@@ -1,0 +1,21 @@
+name: 'EchoSwarm LLM Security Firewall'
+description: 'Autonomously scans Pull Requests for Prompt Injection, Jailbreaks, and Code Tampering.'
+author: 'QA EchoSwarm'
+branding:
+  icon: 'shield'
+  color: 'green'
+inputs:
+  target_files:
+    description: 'Path or pattern of files to scan (e.g., prompts/, src/)'
+    required: false
+    default: '.'
+  strict_mode:
+    description: 'If true, will fail the pipeline if a High/Critical threat is detected'
+    required: false
+    default: 'true'
+runs:
+  using: 'docker'
+  image: 'Dockerfile'
+  args:
+    - ${{ inputs.target_files }}
+    - ${{ inputs.strict_mode }}
