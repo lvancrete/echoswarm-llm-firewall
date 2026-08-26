@@ -44,12 +44,6 @@ jobs:
 
 Fix broken Playwright/Pytest pipelines *structurally* — 100% air-gapped, your codebase never leaves your network.
 
-| Tier | Price | Checkout |
-|---|---|---|
-| **Sandbox (72h)** | Free | [Start free trial](https://buy.polar.sh/polar_cl_d77mHEBgCcKKdnxrhdIoWxwPgGJlh27wQPRkx351A23) |
-| **Commercial** | $3,395/mo | [Buy now](https://buy.polar.sh/polar_cl_bG3sG96L8nGE6wfzg5SpKdBgvXTz40XdVFSci4CtwBQ) |
-| **Enterprise** | $29,500/yr | [Contact & purchase](https://buy.polar.sh/polar_cl_K40fPXoLPFt6zS3cvCnY7l2TVMDfWr108f2ef4PVGtd) |
-
-Already purchased? [Retrieve your license instantly](https://qa-echoswarm.vercel.app/license).
+Checkout is being activated — for immediate enterprise access, **[request a pilot on qa-echoswarm.vercel.app](https://qa-echoswarm.vercel.app)**.
 
 **Powered by [QA EchoSwarm Intelligence](https://qa-echoswarm.vercel.app)** — *deploy a 100% Air-Gapped QA EchoSwarm Node locally to structurally patch timeouts without sending your codebase to the cloud.*
